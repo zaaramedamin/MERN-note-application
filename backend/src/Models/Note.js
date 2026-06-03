@@ -1,10 +1,10 @@
 import mongoose from "mongoose";
 
-// 1- Create a shema for the note
-// 2- model base off that shema
+// 1- Create a schema for the note
+// 2- Model base off that schema
 
 const noteSchema = new mongoose.Schema(
-  {
+  { 
     title: {
       type: String,
       required: true,
@@ -19,7 +19,6 @@ const noteSchema = new mongoose.Schema(
   },
 );
 
-
-const Note = mongoose.model('Note', noteSchema);
+const  Note = mongoose.model('Note', noteSchema);   // model name is Note and the schema is noteSchema
 
 export default Note;
