@@ -1,0 +1,5 @@
+Backend:
+    - npm init -y : insitilise the backend 
+    - npm install express@4.18.2
+    - create server.js
+    - node server.js
