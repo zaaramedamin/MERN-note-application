@@ -3,7 +3,7 @@ import express from "express";
 import {
   getAllNotes,
   createNote,
-  updateNote,
+  updateNote,  
   deleteNote,
 } from "../controllers/noteController.js";
 
