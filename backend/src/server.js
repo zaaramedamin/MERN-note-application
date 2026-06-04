@@ -9,8 +9,6 @@ dotenv.config();
 const app = express(); // Initialize Express app
 const PORT = process.env.PORT || 5001;
 
-connectDB(); // Connect to the database
-
 app.use(express.json()); // Middleware to parse JSON bodies in requests
 app.use(rateLimiter);
 // app.use((req, res, next) => {
@@ -20,6 +18,8 @@ app.use(rateLimiter);
 
 app.use("/api/notes", noteRoutes); // Use the notes routes for any requests to /api/notes
 
-app.listen(PORT, () => {
-  console.log("Server is running on port", PORT);
-});
+connectDB().then(() => {             // Connect to the database 
+  app.listen(PORT, () => {
+    console.log("Server is running on port", PORT);
+  });
+}); 
