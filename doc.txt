@@ -6,3 +6,9 @@ Backend:
     - create db.js connect to the db
     - npm install mongoose@7.0.3
     - create .env file -> npm install dotenv
+
+
+Frontend:
+
+    - npm install vite@latest .
+    - npm install
