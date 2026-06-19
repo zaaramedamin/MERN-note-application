@@ -3,13 +3,16 @@ import express from "express";
 import {
   getAllNotes,
   createNote,
-  updateNote,  
+  updateNote,
   deleteNote,
+  getNoteById,
 } from "../controllers/noteController.js";
 
 const router = express.Router();
 
 router.get("/", getAllNotes);
+
+router.get("/:id", getNoteById);
 
 router.post("/", createNote);
 

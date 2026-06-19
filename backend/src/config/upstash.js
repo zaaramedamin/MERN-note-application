@@ -6,7 +6,7 @@ dotenv.config();
 //Create a rate limiter taht allow 10 requests per 20 seconds
 const ratelimit = new Ratelimit({
   redis: Redis.fromEnv(),
-  limiter: Ratelimit.slidingWindow(5, "10 s"),
+  limiter: Ratelimit.slidingWindow(10, "60 s"),
 });
 
 export default ratelimit;
