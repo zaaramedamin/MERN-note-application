@@ -58,8 +58,8 @@ const NoteDetailPage = () => {
 
   if (loading) {
     return (
-      <div className="flex h-full w-full items-center justify-center text-2xl font-bold text-white">
-        <LoaderIcon className="mr-2 h-6 w-6 animate-spin" />
+      <div className="min-h-screen bg-base-200 flex items-center justify-center">
+        <LoaderIcon className="animate-spin size-10" />
       </div>
     );
   }
